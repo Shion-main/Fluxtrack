@@ -12,8 +12,6 @@ export default function EndSessionModal({
   selectedClass,
   elapsedMinutes,
   onConfirmEnd,
-  hasNextClassSoon,
-  onEndAndGoNext,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
